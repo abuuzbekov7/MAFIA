@@ -1,0 +1,56 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+body {
+    background-image: url(../img/DtbMkiGsk1mjCtAd.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card {
+    background: #fff;
+    width: 700px;
+    display: flex;
+    margin-top: 150px;
+    padding: 50px;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+
+.bola img {
+    width: 250px;
+}
+
+input {
+    outline: none;
+    border: none;
+    background: #e6e6e6;
+    border-radius: 10px;
+    padding: 10px;
+    width: 300px;
+}
+
+textarea {
+    width: 300px;
+    outline: none;
+    border: none;
+    background: #e6e6e6;
+    padding: 10px;
+    border-radius: 10px;
+    height: 100px;
+}
+
+.bola1 button {
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background: #886cd4;
+    color: #fff;
+    padding: 9px ;
+    font-size: 16px;
+}
